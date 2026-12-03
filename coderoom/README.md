@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/1580f473-094f-4caf-a846-aa8cb5f7a383
+
 # CodeRoom
 
 Real-time collaborative code editor. Create a room, share the link, and code together with live cursors.
