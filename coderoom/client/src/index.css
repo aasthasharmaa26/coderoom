@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply bg-ink text-text font-sans antialiased; }
+:focus-visible { outline: 2px solid #F2B84B; outline-offset: 2px; }
+input, select { @apply bg-ink border border-line rounded px-3 py-2 text-text placeholder:text-mute; }
+button { @apply transition-colors; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
